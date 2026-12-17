@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "repo": "weishaaaa/ActionTaimanin-Offline-Server",
+  "branch": "main",
+  "repo_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server",
+  "release_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/tag/v1.2.1",
+  "updated_at": "2026-12-18T01:13:34+08:00",
+  "announcement": "【极力推荐更新】v1.2.1 修复运行日志大量堆积占用磁盘的严重问题，请尽快更新服务端与启动器！",
+  "announcement_en": "[Strongly Recommended Update] v1.2.1 fixes a critical log accumulation issue that heavily impacts disk usage. Please update both the server and launcher!",
+  "launcher": {
+    "version": "1.2.1",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.1/ActionTaimanin-Launcher-v1.2.1.zip",
+    "sha256": "e89f01f8e3b2d9d39f228d5a6e0ad8bc765a1cf8a1bf0fe9a6727ad191631bef",
+    "size": 21586413,
+    "published_at": "2026-12-18T01:13:34+08:00",
+    "changelog": "【极力推荐更新】v1.2.1：修复长时间挂机导致运行日志大量堆积、占用电脑磁盘的严重问题；运行日志上限改为 100 条，每次退出游戏后自动清空运行日志，仅永久保留手动诊断报告。",
+    "changelog_en": "[Strongly Recommended Update] v1.2.1: Fixed a critical issue where excessive runtime logs piled up on disk. Logs are now capped at 100 lines and automatically cleared on game exit, while manual diagnostic reports remain permanently saved."
+  },
+  "launcher_en": {
+    "version": "1.2.1",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.1/ActionTaimanin-Launcher-v1.2.1.zip",
+    "sha256": "e89f01f8e3b2d9d39f228d5a6e0ad8bc765a1cf8a1bf0fe9a6727ad191631bef",
+    "size": 21586413,
+    "published_at": "2026-12-18T01:13:34+08:00",
+    "changelog": "【极力推荐更新】v1.2.1：修复长时间挂机导致运行日志大量堆积、占用电脑磁盘的严重问题；运行日志上限改为 100 条，每次退出游戏后自动清空运行日志，仅永久保留手动诊断报告。",
+    "changelog_en": "[Strongly Recommended Update] v1.2.1: Fixed a critical issue where excessive runtime logs piled up on disk. Logs are now capped at 100 lines and automatically cleared on game exit, while manual diagnostic reports remain permanently saved."
+  },
+  "server": {
+    "version": "1.2.1",
+    "patch_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.1/ActionTaimanin-Offline-Server-v1.2.1.zip",
+    "patch_sha256": "e010cbcf0c11ffe6a5a588ce721bc433855826fa0f71b2a9c7d5abf4903835ef",
+    "patch_size": 485926466,
+    "branch_zip_url": "",
+    "published_at": "2026-12-18T01:13:34+08:00",
+    "changelog": "【极力推荐更新】v1.2.1：修复服务端运行日志无限堆积大量文件夹、给电脑造成较重负担的严重问题；运行日志现改为单文件上限 100 条，每次退出游戏后自动清空运行日志，仅永久保留手动诊断报告。",
+    "changelog_en": "[Strongly Recommended Update] v1.2.1: Fixed a critical issue where the server created excessive log folders and put heavy load on disk. Runtime logs are now capped at 100 lines and auto-cleared after exiting the game, keeping only manual diagnostic reports.",
+    "removed_files": [],
+    "cdn_version": "27107227-1",
+    "cdn_patch_url": "",
+    "cdn_patch_sha256": "",
+    "cdn_patch_size": 0
+  }
+}
