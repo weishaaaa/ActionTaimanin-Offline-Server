@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "repo": "weishaaaa/ActionTaimanin-Offline-Server",
+  "branch": "main",
+  "repo_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server",
+  "release_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/tag/v1.2.3",
+  "updated_at": "2026-12-18T23:51:56+08:00",
+  "announcement": "v1.2.3：补齐官服历代限定商城礼包与限定武器/辅助抽卡池并修复背景图显示；修复启动器自动更新在解压时中断的问题，勾玉一键满配默认水遁之力+全贯穿。",
+  "announcement_en": "v1.2.3: Added missing official limited shop packages and limited weapon/supporter gacha pools with official artwork; fixed auto-updater interruption during extraction; Magatama Max Out now defaults to Water Art + full Penetration.",
+  "launcher": {
+    "version": "1.2.3",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.3/ActionTaimanin-Launcher-v1.2.3.zip",
+    "sha256": "312bd68e81a28550cfdfcd855511993e52c03100fb4aea26db5cbc068ded6994",
+    "size": 21993926,
+    "published_at": "2026-12-18T23:51:56+08:00",
+    "changelog": "v1.2.3：修复启动器与服务端自动更新到 100% 解压时意外关闭的问题（兼容特殊字符/中文路径、跨盘替换与占用重试，并显示更新进度窗口）；勾玉编辑一键满配默认设为「水遁之力」与 5 条满值「贯穿」。※ 此前旧版启动器请本次手动下载覆盖一次启动器文件夹，之后即可稳定使用内置自动更新。",
+    "changelog_en": "v1.2.3: Fixed auto-updater closing unexpectedly at 100% during extraction (supports special characters/Unicode paths, cross-drive replacement, retry on file lock, and visible progress window); Magatama Max Out now defaults to Water Art + 5x MAX Penetration. Note: Users on older launcher versions should manually extract this launcher once to enable reliable auto-updates going forward."
+  },
+  "launcher_en": {
+    "version": "1.2.3",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.3/ActionTaimanin-Launcher-v1.2.3.zip",
+    "sha256": "312bd68e81a28550cfdfcd855511993e52c03100fb4aea26db5cbc068ded6994",
+    "size": 21993926,
+    "published_at": "2026-12-18T23:51:56+08:00",
+    "changelog": "v1.2.3：修复启动器与服务端自动更新到 100% 解压时意外关闭的问题（兼容特殊字符/中文路径、跨盘替换与占用重试，并显示更新进度窗口）；勾玉编辑一键满配默认设为「水遁之力」与 5 条满值「贯穿」。※ 此前旧版启动器请本次手动下载覆盖一次启动器文件夹，之后即可稳定使用内置自动更新。",
+    "changelog_en": "v1.2.3: Fixed auto-updater closing unexpectedly at 100% during extraction (supports special characters/Unicode paths, cross-drive replacement, retry on file lock, and visible progress window); Magatama Max Out now defaults to Water Art + 5x MAX Penetration. Note: Users on older launcher versions should manually extract this launcher once to enable reliable auto-updates going forward."
+  },
+  "server": {
+    "version": "1.2.3",
+    "patch_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.3/ActionTaimanin-Offline-Server-v1.2.3.zip",
+    "patch_sha256": "6132fc4c28640fee17d4033a1e9b8abe3ef2218b6002edbdb97f17c54670c868",
+    "patch_size": 719653590,
+    "branch_zip_url": "",
+    "published_at": "2026-12-18T23:51:56+08:00",
+    "changelog": "v1.2.3：补齐官服全角色专属礼包与历代限定礼包（含水城不知火「晦日幻影」等限定套组）及对应限定辅助/武器抽卡池；补全大量官服原版礼包与抽卡高清背景图并修复部分礼包界面偏移或空白问题。",
+    "changelog_en": "v1.2.3: Completed all character packages and historical limited shop packages (including Shiranui New Year's Eve and other limited sets) along with missing limited supporter/weapon gacha pools; restored official artwork and high-res scene backgrounds and fixed blank/offset package displays.",
+    "removed_files": [],
+    "cdn_version": "27107227-1",
+    "cdn_patch_url": "",
+    "cdn_patch_sha256": "",
+    "cdn_patch_size": 0
+  }
+}
