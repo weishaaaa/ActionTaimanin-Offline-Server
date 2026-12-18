@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "repo": "weishaaaa/ActionTaimanin-Offline-Server",
+  "branch": "main",
+  "repo_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server",
+  "release_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/tag/v1.2.2",
+  "updated_at": "2026-12-18T21:20:44+08:00",
+  "announcement": "v1.2.2：启动器新增武器编辑、辅助编辑与勾玉编辑功能，支持按角色快速筛选已装备内容。",
+  "announcement_en": "v1.2.2: Added Weapon, Supporter, and Magatama editors to the launcher with per-character equipped filtering.",
+  "launcher": {
+    "version": "1.2.2",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.2/ActionTaimanin-Launcher-v1.2.2.zip",
+    "sha256": "70013ec2821c80783d5c6a68f8ee4e883f82963c7cab58aeedfa52808107f264",
+    "size": 21980345,
+    "published_at": "2026-12-18T21:20:44+08:00",
+    "changelog": "v1.2.2：新增武器编辑、辅助编辑与勾玉编辑页面，支持按角色切换并仅显示当前角色已装备的武器、辅助与勾玉，可自由调整等级、突破、技能、附魔、亲密度、套装与 LR/勾玉词条并支持一键满配。",
+    "changelog_en": "v1.2.2: Added Weapon, Supporter, and Magatama editor tabs with per-character equipped filtering. Edit level, awakening, skill level, enchant, affinity, sets, and LR/sub-options with one-click Max Out."
+  },
+  "launcher_en": {
+    "version": "1.2.2",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.2/ActionTaimanin-Launcher-v1.2.2.zip",
+    "sha256": "70013ec2821c80783d5c6a68f8ee4e883f82963c7cab58aeedfa52808107f264",
+    "size": 21980345,
+    "published_at": "2026-12-18T21:20:44+08:00",
+    "changelog": "v1.2.2：新增武器编辑、辅助编辑与勾玉编辑页面，支持按角色切换并仅显示当前角色已装备的武器、辅助与勾玉，可自由调整等级、突破、技能、附魔、亲密度、套装与 LR/勾玉词条并支持一键满配。",
+    "changelog_en": "v1.2.2: Added Weapon, Supporter, and Magatama editor tabs with per-character equipped filtering. Edit level, awakening, skill level, enchant, affinity, sets, and LR/sub-options with one-click Max Out."
+  },
+  "server": {
+    "version": "1.2.1",
+    "patch_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.2/ActionTaimanin-Offline-Server-v1.2.1.zip",
+    "patch_sha256": "e010cbcf0c11ffe6a5a588ce721bc433855826fa0f71b2a9c7d5abf4903835ef",
+    "patch_size": 485926466,
+    "branch_zip_url": "",
+    "published_at": "2026-12-18T21:20:44+08:00",
+    "changelog": "v1.2.1：运行日志上限改为 100 条，退出游戏后自动清空运行日志，仅永久保留手动诊断报告（与 v1.2.1 一致，已更新过服务端无需重复下载）。",
+    "changelog_en": "v1.2.1: Runtime logs are capped at 100 lines and auto-cleared on game exit, keeping only manual diagnostic reports (unchanged since v1.2.1).",
+    "removed_files": [],
+    "cdn_version": "27107227-1",
+    "cdn_patch_url": "",
+    "cdn_patch_sha256": "",
+    "cdn_patch_size": 0
+  }
+}
