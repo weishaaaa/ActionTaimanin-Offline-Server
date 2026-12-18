@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "repo": "weishaaaa/ActionTaimanin-Offline-Server",
+  "branch": "main",
+  "repo_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server",
+  "release_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/tag/v1.2.4",
+  "updated_at": "2026-12-19T01:11:27+08:00",
+  "mirrors": [
+    "https://gh-proxy.com/",
+    "https://edgeone.gh-proxy.com/",
+    "https://hk.gh-proxy.com/",
+    "https://tvv.tw/",
+    "https://fastgit.cc/",
+    "https://cdn.gh-proxy.com/"
+  ],
+  "announcement": "v1.2.4：启动器解除固定路径绑定（开机自动全盘扫描定位服务端）；玩家存档从服务端独立迁至启动器 saves/ 目录并新增导入/打开存档功能；附带可放电脑任意位置运行的通用单文件「旧存档提取器.exe」（支持 v1.2.0 及更早全部历史存档无损迁移）；更新加速镜像源全面升级。",
+  "announcement_en": "v1.2.4: Removed fixed server path binding with automatic PC-wide server scanning; moved saves into a portable saves/ folder inside the launcher with one-click Import/Open buttons; added a portable standalone Save Extractor tool supporting v1.2.0 and earlier legacy saves; upgraded update download mirrors.",
+  "launcher": {
+    "version": "1.2.4",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.4/ActionTaimanin-Launcher-v1.2.4.zip",
+    "sha256": "4f752f76fb45e42975daad64fac53843b72c1d903cf2afc9637b8027e68010e0",
+    "size": 22088325,
+    "published_at": "2026-12-19T01:11:27+08:00",
+    "changelog": "v1.2.4：解除服务端固定安装路径限制，打开启动器自动全盘扫描并定位服务端（支持在「服务端控制」页随时点击「自动扫描」切换）；玩家存档与备份独立存放至启动器 saves/ 目录，新增「打开存档目录」与「导入旧存档」功能，自动更新全程保护 saves/ 不被覆盖；升级多节点加速下载镜像源。",
+    "changelog_en": "v1.2.4: Removed fixed server path restriction with automatic PC-wide server discovery and manual Auto Scan switcher; separated player saves & backups into launcher saves/ folder with Open Saves & Import Save buttons (strictly preserved during auto-updates); upgraded multi-provider download mirrors."
+  },
+  "launcher_en": {
+    "version": "1.2.4",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.4/ActionTaimanin-Launcher-v1.2.4.zip",
+    "sha256": "4f752f76fb45e42975daad64fac53843b72c1d903cf2afc9637b8027e68010e0",
+    "size": 22088325,
+    "published_at": "2026-12-19T01:11:27+08:00",
+    "changelog": "v1.2.4：解除服务端固定安装路径限制，打开启动器自动全盘扫描并定位服务端（支持在「服务端控制」页随时点击「自动扫描」切换）；玩家存档与备份独立存放至启动器 saves/ 目录，新增「打开存档目录」与「导入旧存档」功能，自动更新全程保护 saves/ 不被覆盖；升级多节点加速下载镜像源。",
+    "changelog_en": "v1.2.4: Removed fixed server path restriction with automatic PC-wide server discovery and manual Auto Scan switcher; separated player saves & backups into launcher saves/ folder with Open Saves & Import Save buttons (strictly preserved during auto-updates); upgraded multi-provider download mirrors."
+  },
+  "server": {
+    "version": "1.2.4",
+    "patch_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.4/ActionTaimanin-Offline-Server-v1.2.4.zip",
+    "patch_sha256": "25fea510aef56f0c77b6a0cbbcc8c55373742038d13ac64a3ca2a5ceafaeacbb",
+    "patch_size": 732195396,
+    "branch_zip_url": "",
+    "published_at": "2026-12-19T01:11:27+08:00",
+    "changelog": "v1.2.4：适配启动器独立 saves/ 存档目录与环境诊断识别；附带可放在电脑任意位置双击运行的通用单文件「旧存档提取器.exe」，支持自动全盘扫描并无损迁移 v1.2.0 及更早全部历史版本的旧存档。",
+    "changelog_en": "v1.2.4: Adapted diagnostics and runtime for the launcher portable saves/ folder; bundled the standalone portable Save Extractor tool (runs from any folder on your PC and migrates v1.2.0 and earlier legacy saves safely).",
+    "removed_files": [],
+    "cdn_version": "27107227-2",
+    "cdn_patch_url": "",
+    "cdn_patch_sha256": "",
+    "cdn_patch_size": 0
+  }
+}
