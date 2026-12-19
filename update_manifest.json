@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "repo": "weishaaaa/ActionTaimanin-Offline-Server",
+  "branch": "main",
+  "repo_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server",
+  "release_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/tag/v1.2.5",
+  "updated_at": "2026-12-19T16:35:42+08:00",
+  "mirrors": [
+    "https://gh-proxy.com/",
+    "https://edgeone.gh-proxy.com/",
+    "https://hk.gh-proxy.com/",
+    "https://tvv.tw/",
+    "https://fastgit.cc/",
+    "https://cdn.gh-proxy.com/"
+  ],
+  "announcement": "v1.2.5：全面修复竞技场五大模块（决战竞技场、竞技场之塔、对魔忍 VR、总力战、社团模拟战）的部队预设、对手强度、VR 100层后无限挑战与纹章加成；桌面启动器新增「纹章编辑」功能。",
+  "announcement_en": "v1.2.5: Fixed all 5 Arena modes (Battle Arena, Arena Tower, Taimanin VR, Total War, Circle Mock Battle) including squad presets, opponent stats, endless VR floors past 100, and crest bonuses; added the Crest / Badge Editor to the launcher.",
+  "launcher": {
+    "version": "1.2.5",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.5/ActionTaimanin-Launcher-v1.2.5.zip",
+    "sha256": "0c2995f6d72b66820985b86285380ea0d36cad23a6f944cadfefd39dcd27c814",
+    "size": 22230972,
+    "published_at": "2026-12-19T16:35:42+08:00",
+    "changelog": "v1.2.5：新增「09 纹章编辑」模块，支持按 6 大竞技场模式筛选已装备或全部仓库纹章，自定义等级、剩余强化次数、装备槽位、锁定状态与 3 条官方纹章词条（实时显示精确百分比效果），支持一键极品满配及批量生成并自动装备。",
+    "changelog_en": "v1.2.5: Added the \"09 Crest / Badge Editor\" tab with filtering by all 6 Arena modes (equipped or full inventory), full editing of level, remaining upgrades, equip slot, lock state, and 3 official crest options with live in-game percentage preview, one-click max out, and batch creation with auto-equip."
+  },
+  "launcher_en": {
+    "version": "1.2.5",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.5/ActionTaimanin-Launcher-v1.2.5.zip",
+    "sha256": "0c2995f6d72b66820985b86285380ea0d36cad23a6f944cadfefd39dcd27c814",
+    "size": 22230972,
+    "published_at": "2026-12-19T16:35:42+08:00",
+    "changelog": "v1.2.5：新增「09 纹章编辑」模块，支持按 6 大竞技场模式筛选已装备或全部仓库纹章，自定义等级、剩余强化次数、装备槽位、锁定状态与 3 条官方纹章词条（实时显示精确百分比效果），支持一键极品满配及批量生成并自动装备。",
+    "changelog_en": "v1.2.5: Added the \"09 Crest / Badge Editor\" tab with filtering by all 6 Arena modes (equipped or full inventory), full editing of level, remaining upgrades, equip slot, lock state, and 3 official crest options with live in-game percentage preview, one-click max out, and batch creation with auto-equip."
+  },
+  "server": {
+    "version": "1.2.5",
+    "patch_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.5/ActionTaimanin-Offline-Server-v1.2.5.zip",
+    "patch_sha256": "af1a44ea7067258674bf6dff1ca87a4bb3091edc143ef43cecbef46dac91e7cd",
+    "patch_size": 720454553,
+    "branch_zip_url": "",
+    "published_at": "2026-12-19T16:35:42+08:00",
+    "changelog": "v1.2.5：修复竞技场五大模式（决战竞技场、竞技场之塔、对魔忍 VR、总力战、社团模拟战）部队预设保存与载入问题；重做决战竞技场各段位对手血量/攻防/等级数值；开放对魔忍 VR 100 层后无限挑战与持续成长；修复总力战接力高分统计与纹章银币加成计算，并对齐竞技场周奖励与商店等全部互动功能。",
+    "changelog_en": "v1.2.5: Fixed squad presets across all 5 Arena modes (Battle Arena, Arena Tower, Taimanin VR, Total War, Circle Mock Battle); rebalanced Battle Arena opponent HP, ATK/DEF, and levels to match each tier; unlocked endless Taimanin VR floors past 100 with continuous stat scaling; fixed Total War Relay high-score tracking, crest coin bonus math, weekly rewards, and Arena shop interactions.",
+    "removed_files": [],
+    "cdn_version": "27107227-2",
+    "cdn_patch_url": "",
+    "cdn_patch_sha256": "",
+    "cdn_patch_size": 0
+  }
+}
