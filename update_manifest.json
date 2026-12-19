@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "repo": "weishaaaa/ActionTaimanin-Offline-Server",
+  "branch": "main",
+  "repo_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server",
+  "release_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/tag/v1.2.6",
+  "updated_at": "2026-12-19T19:27:06+08:00",
+  "mirrors": [
+    "https://gh-proxy.com/",
+    "https://edgeone.gh-proxy.com/",
+    "https://hk.gh-proxy.com/",
+    "https://tvv.tw/",
+    "https://fastgit.cc/",
+    "https://cdn.gh-proxy.com/"
+  ],
+  "announcement": "v1.2.6：全面优化游戏内各界面（角色/武器/辅助/勾玉/仓库/商城/图鉴/竞技场）高收藏账号卡顿问题；精简并提速服务端数据库查询与运行开销；启动器勾玉编辑新增「风遁之力」一键极品满配选项。",
+  "announcement_en": "v1.2.6: Eliminated UI lag across characters, weapons, supporters, magatamas, inventory, shop, archive, and Arena on high-collection saves; streamlined server architecture & database indexing; added a Wind Art one-click maxed preset to the Magatama Editor.",
+  "launcher": {
+    "version": "1.2.6",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.6/ActionTaimanin-Launcher-v1.2.6.zip",
+    "sha256": "0e5512ed406b54bc0ff18b940cbcb0d5a245a6b6a4a217d1c4a6a4d42f51d076",
+    "size": 22232088,
+    "published_at": "2026-12-19T19:27:06+08:00",
+    "changelog": "v1.2.6：勾玉编辑新增「一键极品满配 (Lv.5 / 研磨5 / 风遁之力 / 5贯穿满值)」选项，与水遁之力一键满配并列（中英文双语完整支持）；配合服务端静默心跳大幅降低启动器后台运行占用。",
+    "changelog_en": "v1.2.6: Added a \"Max Out (Lv.5 / Polish 5 / Wind Art / 5× Penetrate MAX)\" button alongside Water Art in the Magatama Editor (full bilingual support); reduced background CPU overhead during gameplay."
+  },
+  "launcher_en": {
+    "version": "1.2.6",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.6/ActionTaimanin-Launcher-v1.2.6.zip",
+    "sha256": "0e5512ed406b54bc0ff18b940cbcb0d5a245a6b6a4a217d1c4a6a4d42f51d076",
+    "size": 22232088,
+    "published_at": "2026-12-19T19:27:06+08:00",
+    "changelog": "v1.2.6：勾玉编辑新增「一键极品满配 (Lv.5 / 研磨5 / 风遁之力 / 5贯穿满值)」选项，与水遁之力一键满配并列（中英文双语完整支持）；配合服务端静默心跳大幅降低启动器后台运行占用。",
+    "changelog_en": "v1.2.6: Added a \"Max Out (Lv.5 / Polish 5 / Wind Art / 5× Penetrate MAX)\" button alongside Water Art in the Magatama Editor (full bilingual support); reduced background CPU overhead during gameplay."
+  },
+  "server": {
+    "version": "1.2.6",
+    "patch_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.6/ActionTaimanin-Offline-Server-v1.2.6.zip",
+    "patch_sha256": "e1ce072aad06f70531898cd3288368662a70800976cb626c5785a19a33103d86",
+    "patch_size": 720460260,
+    "branch_zip_url": "",
+    "published_at": "2026-12-19T19:27:06+08:00",
+    "changelog": "v1.2.6：大幅扩展游戏客户端流畅度优化，彻底缓解高收集账号在角色、武器、辅助、勾玉、仓库、商城、图鉴与竞技场界面的卡顿与掉帧；精简服务端代码结构，为武器/辅助/勾玉/仓库/邮件/商店等存档表补齐高频查询索引并自动收敛存档缓存，减少后台心跳日志刷屏。",
+    "changelog_en": "v1.2.6: Broadly expanded in-game smoothness optimizations to eliminate stutter across characters, weapons, supporters, magatamas, inventory, shop, archive, and Arena on large saves; streamlined server code structure, added high-frequency save database indexes with automatic cache cleanup, and silenced noisy idle heartbeat logs.",
+    "removed_files": [],
+    "cdn_version": "27107227-2",
+    "cdn_patch_url": "",
+    "cdn_patch_sha256": "",
+    "cdn_patch_size": 0
+  }
+}
