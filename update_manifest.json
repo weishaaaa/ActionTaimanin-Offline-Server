@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "repo": "weishaaaa/ActionTaimanin-Offline-Server",
+  "branch": "main",
+  "repo_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server",
+  "release_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/tag/v1.2.7",
+  "updated_at": "2026-12-19T20:55:40+08:00",
+  "mirrors": [
+    "https://gh-proxy.com/",
+    "https://edgeone.gh-proxy.com/",
+    "https://hk.gh-proxy.com/",
+    "https://tvv.tw/",
+    "https://fastgit.cc/",
+    "https://cdn.gh-proxy.com/"
+  ],
+  "announcement": "v1.2.7：深度解决返回大厅与切页时的短暂卡顿问题（优化本地红点偏好读写并合并高频写盘，加速大厅/活动/礼包大横幅图片加载），同时将服务端完整包体积缩减近一半。",
+  "announcement_en": "v1.2.7: Resolved remaining stutters when returning to the Lobby or switching menus (accelerated local notification preference lookups & debounced disk saves, plus faster Lobby/event/package banner loading) and cut the server archive size nearly in half.",
+  "launcher": {
+    "version": "1.2.6",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.7/ActionTaimanin-Launcher-v1.2.6.zip",
+    "sha256": "0e5512ed406b54bc0ff18b940cbcb0d5a245a6b6a4a217d1c4a6a4d42f51d076",
+    "size": 22232088,
+    "published_at": "2026-12-19T20:55:40+08:00",
+    "changelog": "v1.2.6：勾玉编辑新增「一键极品满配 (Lv.5 / 研磨5 / 风遁之力 / 5贯穿满值)」选项，与水遁之力一键满配并列（中英文双语完整支持）；降低后台运行占用。",
+    "changelog_en": "v1.2.6: Added a \"Max Out (Lv.5 / Polish 5 / Wind Art / 5× Penetrate MAX)\" button alongside Water Art in the Magatama Editor (full bilingual support); reduced background CPU overhead during gameplay."
+  },
+  "launcher_en": {
+    "version": "1.2.6",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.7/ActionTaimanin-Launcher-v1.2.6.zip",
+    "sha256": "0e5512ed406b54bc0ff18b940cbcb0d5a245a6b6a4a217d1c4a6a4d42f51d076",
+    "size": 22232088,
+    "published_at": "2026-12-19T20:55:40+08:00",
+    "changelog": "v1.2.6：勾玉编辑新增「一键极品满配 (Lv.5 / 研磨5 / 风遁之力 / 5贯穿满值)」选项，与水遁之力一键满配并列（中英文双语完整支持）；降低后台运行占用。",
+    "changelog_en": "v1.2.6: Added a \"Max Out (Lv.5 / Polish 5 / Wind Art / 5× Penetrate MAX)\" button alongside Water Art in the Magatama Editor (full bilingual support); reduced background CPU overhead during gameplay."
+  },
+  "server": {
+    "version": "1.2.7",
+    "patch_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.7/ActionTaimanin-Offline-Server-v1.2.7.zip",
+    "patch_sha256": "97424689553206bb69b0996e0326e496d1f0e219975415ded9f6cbd90d09d8fa",
+    "patch_size": 353933709,
+    "branch_zip_url": "",
+    "published_at": "2026-12-19T20:55:40+08:00",
+    "changelog": "v1.2.7：彻底消除返回大厅及切页、领奖刷新红点时的卡顿掉帧——优化本地偏好红点海量条目的读取速度并合并频繁写盘操作；同时优化大厅、活动与礼包大横幅图片加载速度，并将服务端完整压缩包体积缩减约 350 MB。",
+    "changelog_en": "v1.2.7: Eliminated stutter when returning to the Lobby, switching menus, or refreshing red-dot notifications by accelerating local preference lookups and coalescing frequent disk saves; optimized large Lobby/event/package banner loading and reduced the full server archive by ~350 MB.",
+    "removed_files": [],
+    "cdn_version": "27107227-3",
+    "cdn_patch_url": "",
+    "cdn_patch_sha256": "",
+    "cdn_patch_size": 0
+  }
+}
