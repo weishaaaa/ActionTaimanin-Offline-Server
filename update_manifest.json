@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "repo": "weishaaaa/ActionTaimanin-Offline-Server",
+  "branch": "main",
+  "repo_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server",
+  "release_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/tag/v1.2.9",
+  "updated_at": "2026-12-20T19:34:54+08:00",
+  "mirrors": [
+    "https://gh-proxy.com/",
+    "https://edgeone.gh-proxy.com/",
+    "https://hk.gh-proxy.com/",
+    "https://tvv.tw/",
+    "https://fastgit.cc/",
+    "https://cdn.gh-proxy.com/"
+  ],
+  "announcement": "v1.2.9（强烈推荐更新）：紧急修复部分新安装电脑启动后游戏提示「连接服务器失败」的本地 HTTPS 证书不匹配问题，新增启动时自动校验证书信任链与自愈重签机制。启动器维持 v1.2.8 无需重装，老用户直接在启动器内更新服务端即可。",
+  "announcement_en": "v1.2.9 (Highly Recommended): Fixes the local HTTPS certificate mismatch that caused \"Failed to connect to server\" on newly installed PCs, and adds automatic certificate chain verification and self-healing on startup. Launcher remains v1.2.8 — existing users only need to update the server.",
+  "launcher": {
+    "version": "1.2.8",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.9/ActionTaimanin-Launcher-v1.2.8.zip",
+    "sha256": "cb782e6acef42536ab508f5a3f0dd01e41c8b37b3ca4eae27698b9f0e89aa7f0",
+    "size": 22272889,
+    "published_at": "2026-12-20T19:34:54+08:00",
+    "changelog": "v1.2.8：新增「已有辅助一键满配」功能（一键将已拥有辅助的等级、突破、好感度升至最高，快速开启各类辅助阵型）；优化服务端启动失败提示，直接显示真实错误原因，不再误报 443 端口占用。",
+    "changelog_en": "v1.2.8: Added \"Max All Owned Supporters\" to quickly max level, awakening, and affinity for unlocking Supporter Formations; improved startup failure dialogs to report the actual error cause instead of blaming port 443."
+  },
+  "launcher_en": {
+    "version": "1.2.8",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.9/ActionTaimanin-Launcher-v1.2.8.zip",
+    "sha256": "cb782e6acef42536ab508f5a3f0dd01e41c8b37b3ca4eae27698b9f0e89aa7f0",
+    "size": 22272889,
+    "published_at": "2026-12-20T19:34:54+08:00",
+    "changelog": "v1.2.8：新增「已有辅助一键满配」功能（一键将已拥有辅助的等级、突破、好感度升至最高，快速开启各类辅助阵型）；优化服务端启动失败提示，直接显示真实错误原因，不再误报 443 端口占用。",
+    "changelog_en": "v1.2.8: Added \"Max All Owned Supporters\" to quickly max level, awakening, and affinity for unlocking Supporter Formations; improved startup failure dialogs to report the actual error cause instead of blaming port 443."
+  },
+  "server": {
+    "version": "1.2.9",
+    "patch_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.9/ActionTaimanin-Offline-Server-v1.2.9.zip",
+    "patch_sha256": "e971e2e1982ae5ef07c5aeb822469d54ba63d8827bd3b880a782fb801730ce9c",
+    "patch_size": 353999514,
+    "branch_zip_url": "",
+    "published_at": "2026-12-20T19:34:54+08:00",
+    "changelog": "v1.2.9（强烈推荐更新）：1) 彻底清理分发包中误带入的旧机本地服务器证书，修复其他电脑首次安装后进入游戏提示「连接服务器失败」的问题；2) 服务端启动时自动校验本机根证书信任状态与证书签发链，发现不一致自动重新签发并安装信任；3) 诊断报告新增本地 HTTPS 证书签发链核查项，便于快速定位连接异常。",
+    "changelog_en": "v1.2.9 (Highly Recommended): 1) Removed stale server certificate files accidentally bundled in v1.2.8 that caused \"Failed to connect to server\" on fresh PCs; 2) Added automatic Windows root-CA trust verification and strict certificate chain self-healing on server startup; 3) Added HTTPS certificate chain inspection to the diagnostic report.",
+    "removed_files": [],
+    "cdn_version": "27107227-3",
+    "cdn_patch_url": "",
+    "cdn_patch_sha256": "",
+    "cdn_patch_size": 0
+  }
+}
