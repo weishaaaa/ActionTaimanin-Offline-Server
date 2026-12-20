@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "repo": "weishaaaa/ActionTaimanin-Offline-Server",
+  "branch": "main",
+  "repo_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server",
+  "release_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/tag/v1.2.8",
+  "updated_at": "2026-12-20T17:59:55+08:00",
+  "mirrors": [
+    "https://gh-proxy.com/",
+    "https://edgeone.gh-proxy.com/",
+    "https://hk.gh-proxy.com/",
+    "https://tvv.tw/",
+    "https://fastgit.cc/",
+    "https://cdn.gh-proxy.com/"
+  ],
+  "announcement": "v1.2.8（强烈推荐更新）：全面修复迎新活动与每周任务进度实时刷新及重置异常，完整修复特别活动（五车学园/秘密基地B1/B2），大幅提升客户端小更新后的启动兼容性；启动器新增「已有辅助一键满配」并优化启动报错提示。",
+  "announcement_en": "v1.2.8 (Highly Recommended): Fixed real-time progress updates & reset issues for Welcome Event and Weekly Missions, overhauled Special Activities (Gossha Academy / Secret Base B1 & B2), removed startup crashes after minor Steam client updates, and added \"Max All Owned Supporters\" + accurate startup error diagnostics in the launcher.",
+  "launcher": {
+    "version": "1.2.8",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.8/ActionTaimanin-Launcher-v1.2.8.zip",
+    "sha256": "cb782e6acef42536ab508f5a3f0dd01e41c8b37b3ca4eae27698b9f0e89aa7f0",
+    "size": 22272889,
+    "published_at": "2026-12-20T17:59:55+08:00",
+    "changelog": "v1.2.8：新增「已有辅助一键满配」功能（一键将已拥有辅助的等级、突破、好感度升至最高，快速开启各类辅助阵型）；优化服务端启动失败提示，直接显示真实错误原因，不再误报 443 端口占用。",
+    "changelog_en": "v1.2.8: Added \"Max All Owned Supporters\" to quickly max level, awakening, and affinity for unlocking Supporter Formations; improved startup failure dialogs to report the actual error cause instead of blaming port 443."
+  },
+  "launcher_en": {
+    "version": "1.2.8",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.8/ActionTaimanin-Launcher-v1.2.8.zip",
+    "sha256": "cb782e6acef42536ab508f5a3f0dd01e41c8b37b3ca4eae27698b9f0e89aa7f0",
+    "size": 22272889,
+    "published_at": "2026-12-20T17:59:55+08:00",
+    "changelog": "v1.2.8：新增「已有辅助一键满配」功能（一键将已拥有辅助的等级、突破、好感度升至最高，快速开启各类辅助阵型）；优化服务端启动失败提示，直接显示真实错误原因，不再误报 443 端口占用。",
+    "changelog_en": "v1.2.8: Added \"Max All Owned Supporters\" to quickly max level, awakening, and affinity for unlocking Supporter Formations; improved startup failure dialogs to report the actual error cause instead of blaming port 443."
+  },
+  "server": {
+    "version": "1.2.8",
+    "patch_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.8/ActionTaimanin-Offline-Server-v1.2.8.zip",
+    "patch_sha256": "ae58275ea9af3efd99a851fd25cfaca76779c600638e90ed90f368fc0168536e",
+    "patch_size": 354001252,
+    "branch_zip_url": "",
+    "published_at": "2026-12-20T17:59:55+08:00",
+    "changelog": "v1.2.8：1) 迎新活动、每周任务、通行证与成就改为实时推送刷新，根治任务完成后进度自动重置、天数显示错乱及重复标签页，修正批量贩卖/制作/关卡掉落与徽章贩卖计数；2) 全面修复特别活动（五车学园、秘密基地 B1/B2）并核验全部辅助阵型生效；3) 服务端启动不再受客户端小版本更新或路径变动影响而崩溃。",
+    "changelog_en": "v1.2.8: 1) Added live progress sync for Welcome Event, Weekly Missions, Pass Missions, and Achievements, fixed completion reset bugs, day-window alignment, duplicate tabs, and batch sell/craft/drop/badge counts; 2) Fully aligned Special Activities (Gossha Academy, Secret Base B1 & B2) and verified all Supporter Formations; 3) Eliminated startup crashes caused by minor Steam client updates or path differences.",
+    "removed_files": [],
+    "cdn_version": "27107227-3",
+    "cdn_patch_url": "",
+    "cdn_patch_sha256": "",
+    "cdn_patch_size": 0
+  }
+}
