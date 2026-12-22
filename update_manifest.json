@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "repo": "weishaaaa/ActionTaimanin-Offline-Server",
+  "branch": "main",
+  "repo_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server",
+  "release_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/tag/v1.2.10",
+  "updated_at": "2026-12-22T21:06:08+08:00",
+  "mirrors": [
+    "https://gh-proxy.com/",
+    "https://edgeone.gh-proxy.com/",
+    "https://hk.gh-proxy.com/",
+    "https://tvv.tw/",
+    "https://fastgit.cc/",
+    "https://cdn.gh-proxy.com/"
+  ],
+  "announcement": "v1.2.10：同步合并 2026-12-22 官服每周更新内容（自选 Pick up 抽卡、特务中队特别召集礼包、4 套圣诞服装复刻、突发每日任务与圣诞限时活动、轮换抽卡「武器系列 第2弹」、Boss 战 103 赛季与挑战赛 51 赛季），历史往期活动与卡池全部保留不丢失。启动器维持 v1.2.8，老用户在启动器内一键更新服务端即可。",
+  "announcement_en": "v1.2.10: Merged the 2026-12-22 official weekly update additively (Selection Gacha, Task Force Special Assemble package, 4 Christmas costume reruns, Daily Quest & Christmas limited missions, Rotation Gacha \"Weapons II\", Boss Battle Season 103, and Challenge Season 51) while keeping all previous events & banners active. Launcher remains v1.2.8 — existing users only need to update the server.",
+  "launcher": {
+    "version": "1.2.8",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.10/ActionTaimanin-Launcher-v1.2.8.zip",
+    "sha256": "cb782e6acef42536ab508f5a3f0dd01e41c8b37b3ca4eae27698b9f0e89aa7f0",
+    "size": 22272889,
+    "published_at": "2026-12-22T21:06:08+08:00",
+    "changelog": "v1.2.8：新增「已有辅助一键满配」功能（一键将已拥有辅助的等级、突破、好感度升至最高，快速开启各类辅助阵型）；优化服务端启动失败提示，直接显示真实错误原因，不再误报 443 端口占用。",
+    "changelog_en": "v1.2.8: Added \"Max All Owned Supporters\" to quickly max level, awakening, and affinity for unlocking Supporter Formations; improved startup failure dialogs to report the actual error cause instead of blaming port 443."
+  },
+  "launcher_en": {
+    "version": "1.2.8",
+    "zip_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.10/ActionTaimanin-Launcher-v1.2.8.zip",
+    "sha256": "cb782e6acef42536ab508f5a3f0dd01e41c8b37b3ca4eae27698b9f0e89aa7f0",
+    "size": 22272889,
+    "published_at": "2026-12-22T21:06:08+08:00",
+    "changelog": "v1.2.8：新增「已有辅助一键满配」功能（一键将已拥有辅助的等级、突破、好感度升至最高，快速开启各类辅助阵型）；优化服务端启动失败提示，直接显示真实错误原因，不再误报 443 端口占用。",
+    "changelog_en": "v1.2.8: Added \"Max All Owned Supporters\" to quickly max level, awakening, and affinity for unlocking Supporter Formations; improved startup failure dialogs to report the actual error cause instead of blaming port 443."
+  },
+  "server": {
+    "version": "1.2.10",
+    "patch_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/download/v1.2.10/ActionTaimanin-Offline-Server-v1.2.10.zip",
+    "patch_sha256": "1b953747923d5dc9f1adaa1ed7e5e6be4c819c504b3150a58ffffb03dad66a60",
+    "patch_size": 353999571,
+    "branch_zip_url": "",
+    "published_at": "2026-12-22T21:06:08+08:00",
+    "changelog": "v1.2.10：以只增不减方式完整合并 2026-12-22 官服周二更新内容——新增激活自选 Pick up 抽卡及配套限定任务、特务中队特别召集限时礼包与购买奖励、4 套圣诞服装复刻（艾娜/艾蕾欧诺尔/安涅萝洁/天宫紫水）、每日任务 AP 减半与 25 项圣诞/突发限时任务、轮换抽卡新增「武器系列 第2弹」，同步推进 Boss 战 103 赛季、挑战赛 51 赛季（英格丽特/风魔时子/风魔天音）及 8 项秘密任务新词条；历史各期活动、礼包与卡池全部保留。",
+    "changelog_en": "v1.2.10: Additively merged the 2026-12-22 official weekly update — activated Selection Gacha & missions, Task Force Special Assemble limited package & rewards, 4 Christmas costume reruns (Aina, Eleonor, Annerose, Shisui), Daily Quest 50% AP reduction & 25 limited missions, Rotation Gacha \"Weapons II\", plus Boss Battle Season 103, Challenge Season 51 (Ingrid/Tokiko/Amane), and refreshed Secret Quest modifiers while preserving all previous events and pools.",
+    "removed_files": [],
+    "cdn_version": "27107227-3",
+    "cdn_patch_url": "",
+    "cdn_patch_sha256": "",
+    "cdn_patch_size": 0
+  }
+}
