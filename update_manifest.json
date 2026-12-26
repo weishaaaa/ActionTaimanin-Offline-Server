@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "repo": "weishaaaa/ActionTaimanin-Offline-Server",
+  "branch": "main",
+  "repo_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server",
+  "release_url": "https://github.com/weishaaaa/ActionTaimanin-Offline-Server/releases/tag/discontinued",
+  "updated_at": "2026-12-26T11:14:21+08:00",
+  "discontinued": true,
+  "announcement": "由于被倒卖狗私自获取此项目并加以魔改，然后在淘宝上售卖骗钱，此项目永久下架。",
+  "announcement_en": "Permanently discontinued due to unauthorized modification and paid resale on Taobao."
+}
